@@ -6,6 +6,9 @@
 * Spotify Web API Reference: https://developer.spotify.com/documentation/web-api/reference/#/
 * CleverProgrammers' React Spotify Clone Github: https://github.com/CleverProgrammers/spotify-clone
 * react-h5-audio-player npm page: https://www.npmjs.com/package/react-h5-audio-player
-> github code that shows all possible props for it, as well as other useful things: https://github.com/lhz516/react-h5-audio-player/blob/fa1a61eb7f77146e1ce4547a14181279be68ecfd/src/index.tsx#L99
+* * github code that shows all possible props for it, as well as other useful things: https://github.com/lhz516/react-h5-audio-player/blob/fa1a61eb7f77146e1ce4547a14181279be68ecfd/src/index.tsx#L99
+
+***
+
 ### Design References
 * Swipo's Color Pallete (as of 10/26/21): https://coolors.co/10d48e-ffffff-505a5b-0e0f0e-506452
